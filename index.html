@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Lucero ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Libre+Baskerville&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(120deg,#fde2e4,#fbc2eb,#fadadd);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Libre Baskerville',serif;
+    padding:25px;
+}
+
+.frame{
+    padding:18px;
+    border-radius:28px;
+    background:
+        linear-gradient(#fffafc,#fffafc) padding-box,
+        linear-gradient(135deg,#c9184a,#ff8fab,#c9184a) border-box;
+    border:6px solid transparent;
+    max-width:760px;
+    width:100%;
+}
+
+.card{
+    background:#fffafc;
+    padding:60px 50px;
+    border-radius:22px;
+    box-shadow:0 25px 60px rgba(0,0,0,.25);
+    text-align:center;
+    position:relative;
+}
+
+.card::before{
+    content:"🌷";
+    font-size:3rem;
+    position:absolute;
+    top:-26px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#fffafc;
+    padding:0 18px;
+}
+
+.line{
+    font-size:1.35rem;
+    color:#6a1f3c;
+    margin:22px 0;
+    opacity:0;
+    animation:fadeUp 1.5s forwards;
+}
+
+.line:nth-child(1){animation-delay:.5s}
+.line:nth-child(2){animation-delay:2s}
+.line:nth-child(3){animation-delay:3.5s}
+.line:nth-child(4){animation-delay:5s}
+.line:nth-child(5){animation-delay:6.5s}
+.line:nth-child(6){animation-delay:8s}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.name{
+    margin-top:35px;
+    font-family:'Great Vibes',cursive;
+    font-size:3.3rem;
+    color:#a11f4a;
+    opacity:0;
+    animation:fadeUp 1.5s forwards;
+    animation-delay:9.8s;
+}
+
+.question{
+    margin-top:35px;
+    font-family:'Great Vibes',cursive;
+    font-size:3.6rem;
+    color:#c9184a;
+    opacity:0;
+    animation:fadeUp 1.5s forwards;
+    animation-delay:11.5s;
+}
+
+.button{
+    display:inline-block;
+    margin-top:40px;
+    padding:18px 60px;
+    font-size:1.5rem;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ff4d6d,#ff8fab);
+    color:white;
+    text-decoration:none;
+    box-shadow:0 14px 30px rgba(255,77,109,.45);
+    opacity:0;
+    animation:fadeUp 1.5s forwards;
+    animation-delay:13.5s;
+    transition:.3s;
+}
+
+.button:hover{
+    transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MÚSICA -->
+<audio autoplay loop muted playsinline>
+    <source src="audio/Te amo.mp3" type="audio/mpeg">
+</audio>
+
+<div class="frame">
+<div class="card">
+
+    <div class="line">Hay personas que llegan a tu vida</div>
+    <div class="line">y sin hacer ruido, lo cambian todo.</div>
+    <div class="line">Desde que estás tú,</div>
+    <div class="line">mis días sonríen más</div>
+    <div class="line">y mi corazón se siente en casa.</div>
+    <div class="line">
+        No sé qué nos depare el destino,<br>
+        pero sí sé que quiero vivirlo contigo.
+    </div>
+
+    <div class="name">Lucero ✨</div>
+
+    <div class="question">¿Quieres ser mi San Valentín? ❤️</div>
+
+    <a href="si.html" class="button">Sí 💕</a>
+
+</div>
+</div>
+</body>
+</html>

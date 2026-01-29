@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Libre+Baskerville&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(120deg,#fbc2eb,#fde2e4,#f9c5d1);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Libre Baskerville',serif;
+    padding:25px;
+}
+
+.frame{
+    padding:18px;
+    border-radius:28px;
+    background:
+        linear-gradient(#fffafc,#fffafc) padding-box,
+        linear-gradient(135deg,#ff4d6d,#ff8fab,#ff4d6d) border-box;
+    border:6px solid transparent;
+    max-width:760px;
+    width:100%;
+}
+
+.card{
+    background:#fffafc;
+    padding:70px 55px;
+    border-radius:22px;
+    box-shadow:0 25px 60px rgba(0,0,0,.25);
+    text-align:center;
+}
+
+.title{
+    font-family:'Great Vibes',cursive;
+    font-size:3.6rem;
+    color:#c9184a;
+}
+
+.text{
+    margin-top:30px;
+    font-size:1.4rem;
+    color:#6a1f3c;
+    line-height:1.8;
+}
+
+.button{
+    display:inline-block;
+    margin-top:45px;
+    padding:18px 65px;
+    font-size:1.5rem;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ff4d6d,#ff8fab);
+    color:white;
+    text-decoration:none;
+    box-shadow:0 14px 30px rgba(255,77,109,.45);
+    transition:.3s;
+    animation:softShake 3.5s infinite;
+}
+
+@keyframes softShake{
+    0%{transform:translateX(0);}
+    85%{transform:translateX(0);}
+    90%{transform:translateX(-2px);}
+    93%{transform:translateX(2px);}
+    96%{transform:translateX(-2px);}
+    100%{transform:translateX(0);}
+}
+
+.button:hover{
+    transform:scale(1.1);
+    animation:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MÚSICA -->
+<audio autoplay loop muted playsinline>
+    <source src="audio/Te amo.mp3" type="audio/mpeg">
+</audio>
+
+<div class="frame">
+<div class="card">
+
+    <div class="title">Gracias por decir que sí 💖</div>
+
+    <div class="text">
+        Desde este momento,<br>
+        prometo cuidarte con el corazón,<br>
+        hacerte sonreír en los días grises<br>
+        y elegirte siempre.<br><br>
+        Ahora… tengo un pequeño regalo para ti ✨
+    </div>
+
+    <a 
+      href="intent://#Intent;package=com.mobile.legends;scheme=market;end"
+      class="button">
+      Ir 💖
+    </a>
+
+</div>
+</div>
+</body>
+</html>
